@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
 
-DATABASE_URL = "mysql+pymysql://root:nhidan2310@localhost/hospital_db"
+DATABASE_URL = "mysql+pymysql://root:123456@localhost/hospital_db"
 
 engine = create_engine(
     DATABASE_URL,
